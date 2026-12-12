@@ -127,3 +127,4 @@ _코다리 에이전트만 읽고 쓰는 개인 노트. 학습·교훈·자주 �
 - [2026-12-09] Designer가 제공한 'Thumbnail Automation Design System Final Specification'에 기반하여 썸네일 자동화 스크립트의 MVP 구현 및 개발 로드맵을 착수하라. → 산출물 sessions/2026-12-09T17-19/developer.md
 - [2026-12-09] Designer가 제공한 'Thumbnail Automation Design System Final Specification' 및 이전의 개발 계획을 기반으로 썸네일 자동화 스크립트 MVP 구현을 위한 구체적인 개발 착수 단계(Phase 1 재확인)를 즉시 시작하라. → 산출물 sessions/2026-12-09T18-04/developer.md
 - [2026-12-09] Designer가 제공한 'Thumbnail Automation Design System Final Specification'을 기반으로 썸네일 자동화 스크립트의 MVP 구현을 완료하고, 실제 작동하는 시스템을 구축하라. → 산출물 sessions/2026-12-09T20-34/developer.md
+- [2026-12-12] Designer가 제공한 'Thumbnail Automation Design System Final Specification'을 기반으로 썸네일 자동화 스크립트의 MVP 구현을 최종 완료하고, 실제 작동하는 시스템(자동화 파이프라인)을 구축하라. 이 과정에서 디자인 사양 준수 여부를 자기 검증 루프를 통해 확인해야 한다. → 산출물 sessions/2026-12-12T08-38/developer.md
